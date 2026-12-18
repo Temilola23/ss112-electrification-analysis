@@ -1,0 +1,18 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "scipy": "1.18.1",
+  "files": [
+    {
+      "file": "stata-original/dataverse_dataset_MN_2015-12-10.dta",
+      "bytes": 155880,
+      "sha256": "f3d79a19e1b9a0d86067bfa6578f788347db6c217cc635e1c44b3084f1c245d0"
+    },
+    {
+      "file": "stata-original/dataverse_dataset_PN_2015-12-12.dta",
+      "bytes": 1706914,
+      "sha256": "cd3bb3efe25dc067e23855667d31adf762d45c9d0bf68166b0abf969359034ec"
+    }
+  ]
+}

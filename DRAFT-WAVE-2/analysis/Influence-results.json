@@ -1,0 +1,98 @@
+{
+  "plan": "Influence-analysis-plan.md",
+  "n": 799,
+  "rank": 52,
+  "df": 747,
+  "data_sha256": "f3d79a19e1b9a0d86067bfa6578f788347db6c217cc635e1c44b3084f1c245d0",
+  "max_hat_diagonal": 0.6235649892138015,
+  "minimum_one_minus_h": 0.37643501078619845,
+  "all_single_deletions_preserve_rank": true,
+  "max_abs_baseline_coefficient_difference": 0.0,
+  "critical_value_t747_from_verified_model": 1.9631447800684145,
+  "results": {
+    "Eskom Q4 full slope": {
+      "HC1": {
+        "b": 1.0367876482101956,
+        "se": 0.1687286911487712,
+        "lo95": 0.7055487989337097,
+        "hi95": 1.3680264974866816
+      },
+      "HC3": {
+        "b": 1.0367876482101956,
+        "se": 0.17980672272036152,
+        "lo95": 0.683801019080509,
+        "hi95": 1.3897742773398822
+      },
+      "leave_one_out_min": 0.9984225701269215,
+      "leave_one_out_max": 1.0910135363475322,
+      "max_abs_shift": 0.05422588813733659,
+      "omitted_row_at_largest_shift": 137,
+      "direct_qr_extrema_checks": [
+        {
+          "omitted_row": 137,
+          "identity_minus_direct_qr_abs_difference": 3.419486915845482e-14
+        },
+        {
+          "omitted_row": 451,
+          "identity_minus_direct_qr_abs_difference": 1.0325074129013956e-14
+        }
+      ]
+    },
+    "Municipal Q4 full slope": {
+      "HC1": {
+        "b": 0.18355278036353564,
+        "se": 0.12360701088402128,
+        "lo95": -0.05910567783329043,
+        "hi95": 0.4262112385603617
+      },
+      "HC3": {
+        "b": 0.18355278036353564,
+        "se": 0.15587017496135308,
+        "lo95": -0.12244293998019515,
+        "hi95": 0.4895485007072664
+      },
+      "leave_one_out_min": 0.14719179246655578,
+      "leave_one_out_max": 0.25376320106682176,
+      "max_abs_shift": 0.07021042070328613,
+      "omitted_row_at_largest_shift": 707,
+      "direct_qr_extrema_checks": [
+        {
+          "omitted_row": 168,
+          "identity_minus_direct_qr_abs_difference": 2.4702462297909733e-15
+        },
+        {
+          "omitted_row": 707,
+          "identity_minus_direct_qr_abs_difference": 1.0774714453987144e-13
+        }
+      ]
+    },
+    "Q4 Eskom minus municipal full slope": {
+      "HC1": {
+        "b": 0.8532348678466601,
+        "se": 0.20916037950942615,
+        "lo95": 0.44262276061560163,
+        "hi95": 1.2638469750777186
+      },
+      "HC3": {
+        "b": 0.8532348678466601,
+        "se": 0.2379621166866248,
+        "lo95": 0.3860807806192817,
+        "hi95": 1.3203889550740386
+      },
+      "leave_one_out_min": 0.7830244471433312,
+      "leave_one_out_max": 0.9074607559840231,
+      "max_abs_shift": 0.07021042070332897,
+      "omitted_row_at_largest_shift": 707,
+      "direct_qr_extrema_checks": [
+        {
+          "omitted_row": 137,
+          "identity_minus_direct_qr_abs_difference": 6.09512440519211e-14
+        },
+        {
+          "omitted_row": 707,
+          "identity_minus_direct_qr_abs_difference": 1.45328193923433e-13
+        }
+      ]
+    }
+  }
+}

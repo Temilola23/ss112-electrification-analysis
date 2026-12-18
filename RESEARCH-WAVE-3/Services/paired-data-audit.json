@@ -1,0 +1,91 @@
+{
+  "rows": 7530,
+  "pairs": 3765,
+  "unique_tracts": 2938,
+  "unique_municipalities": 688,
+  "unique_borders": 1171,
+  "municipality_border_intersections": 2342,
+  "pair_size_counts": {
+    "2": 3765
+  },
+  "municipalities_per_pair": {
+    "2": 3765
+  },
+  "borders_per_pair": {
+    "1": 3765
+  },
+  "provinces_per_pair": {
+    "1": 3488,
+    "2": 277
+  },
+  "max_tract_repetition": 34,
+  "missing_cells": 0,
+  "pair_covariate_differences": {
+    "VA_nonwhite_MN": {
+      "mean_abs_pair_difference": 9.436274528503418,
+      "median_abs_pair_difference": 6.465370178222656,
+      "p95_abs_pair_difference": 30.559024810791,
+      "max_abs_pair_difference": 84.4805679321289
+    },
+    "distance_grid_km": {
+      "mean_abs_pair_difference": 11.988107681274414,
+      "median_abs_pair_difference": 6.294098854064941,
+      "p95_abs_pair_difference": 39.314221191406226,
+      "max_abs_pair_difference": 166.39541625976562
+    },
+    "distance_road_km": {
+      "mean_abs_pair_difference": 9.382741928100586,
+      "median_abs_pair_difference": 4.660706996917725,
+      "p95_abs_pair_difference": 33.924631500244125,
+      "max_abs_pair_difference": 115.57139587402344
+    },
+    "slope_mean": {
+      "mean_abs_pair_difference": 0.5556833148002625,
+      "median_abs_pair_difference": 0.3838924169540405,
+      "p95_abs_pair_difference": 1.6879306554794304,
+      "max_abs_pair_difference": 4.001169204711914
+    },
+    "elevation_mean": {
+      "mean_abs_pair_difference": 117.2584457397461,
+      "median_abs_pair_difference": 74.12024688720703,
+      "p95_abs_pair_difference": 369.63770141601543,
+      "max_abs_pair_difference": 1373.0447998046875
+    },
+    "h96": {
+      "mean_abs_pair_difference": 2587.640625,
+      "median_abs_pair_difference": 1043.0,
+      "p95_abs_pair_difference": 9104.799999999994,
+      "max_abs_pair_difference": 82911.0
+    },
+    "density96": {
+      "mean_abs_pair_difference": 9229.4462890625,
+      "median_abs_pair_difference": 288.3665771484375,
+      "p95_abs_pair_difference": 47840.53749999996,
+      "max_abs_pair_difference": 571858.25
+    },
+    "noschool96": {
+      "mean_abs_pair_difference": 6.65750789642334,
+      "median_abs_pair_difference": 4.753759384155273,
+      "p95_abs_pair_difference": 19.68886604309082,
+      "max_abs_pair_difference": 47.872554779052734
+    },
+    "lowincome96": {
+      "mean_abs_pair_difference": 22.43242073059082,
+      "median_abs_pair_difference": 17.797443389892578,
+      "p95_abs_pair_difference": 58.37703170776367,
+      "max_abs_pair_difference": 100.0
+    },
+    "median1996": {
+      "mean_abs_pair_difference": 28299.974609375,
+      "median_abs_pair_difference": 6086.0302734375,
+      "p95_abs_pair_difference": 110082.33124999996,
+      "max_abs_pair_difference": 360000.0
+    },
+    "noel1996": {
+      "mean_abs_pair_difference": 1183.6749267578125,
+      "median_abs_pair_difference": 513.0,
+      "p95_abs_pair_difference": 4095.5999999999913,
+      "max_abs_pair_difference": 29814.0
+    }
+  }
+}

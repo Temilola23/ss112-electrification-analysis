@@ -1,0 +1,90 @@
+[
+  {
+    "Eskom": 0,
+    "quarter": 1,
+    "split_b": 0.017435195270908553,
+    "fully_interacted_b": 0.017435195270920252,
+    "coefficient_difference": -1.1698975121987587e-14,
+    "split_hc1_se": 0.16204561787887745,
+    "fully_interacted_hc1_se": 0.15899066820076854,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.1111111111111112
+  },
+  {
+    "Eskom": 0,
+    "quarter": 2,
+    "split_b": 0.1695616852014226,
+    "fully_interacted_b": 0.1695616852014222,
+    "coefficient_difference": 3.885780586188048e-16,
+    "split_hc1_se": 0.11287220216510731,
+    "fully_interacted_hc1_se": 0.11074428965267909,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.1111111111111112
+  },
+  {
+    "Eskom": 0,
+    "quarter": 3,
+    "split_b": 0.024749577703992297,
+    "fully_interacted_b": 0.024749577703995333,
+    "coefficient_difference": -3.0357660829594124e-15,
+    "split_hc1_se": 0.15231152625813685,
+    "fully_interacted_hc1_se": 0.14944008761978567,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.1111111111111112
+  },
+  {
+    "Eskom": 0,
+    "quarter": 4,
+    "split_b": 0.18355278036353423,
+    "fully_interacted_b": 0.18355278036353564,
+    "coefficient_difference": -1.4155343563970746e-15,
+    "split_hc1_se": 0.12598207605358222,
+    "fully_interacted_hc1_se": 0.12360701088419455,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.1111111111111112
+  },
+  {
+    "Eskom": 1,
+    "quarter": 1,
+    "split_b": 0.06992134037589524,
+    "fully_interacted_b": 0.0699213403758965,
+    "coefficient_difference": -1.2628786905111156e-15,
+    "split_hc1_se": 0.047661876142082144,
+    "fully_interacted_hc1_se": 0.04808930742163734,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.050682261208577
+  },
+  {
+    "Eskom": 1,
+    "quarter": 2,
+    "split_b": 0.21942642641704418,
+    "fully_interacted_b": 0.21942642641704505,
+    "coefficient_difference": -8.604228440844963e-16,
+    "split_hc1_se": 0.1050368843912182,
+    "fully_interacted_hc1_se": 0.105978854232309,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.050682261208577
+  },
+  {
+    "Eskom": 1,
+    "quarter": 3,
+    "split_b": 0.33968837605737473,
+    "fully_interacted_b": 0.339688376057377,
+    "coefficient_difference": -2.275957200481571e-15,
+    "split_hc1_se": 0.0984680537067623,
+    "fully_interacted_hc1_se": 0.09935111433294305,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.050682261208577
+  },
+  {
+    "Eskom": 1,
+    "quarter": 4,
+    "split_b": 1.0367876482101936,
+    "fully_interacted_b": 1.0367876482101959,
+    "coefficient_difference": -2.220446049250313e-15,
+    "split_hc1_se": 0.16722898312172865,
+    "fully_interacted_hc1_se": 0.1687286911487461,
+    "pooled_HC1_multiplier": 1.069611780455154,
+    "split_HC1_multiplier": 1.050682261208577
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "model": "T1_1",
+    "term": "VA_nonwhite",
+    "published_b": 0.343,
+    "computed_b": 0.34303593533182075,
+    "published_se": 0.032,
+    "computed_se": 0.03236771185983733,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_2",
+    "term": "VA_nonwhite",
+    "published_b": 0.28,
+    "computed_b": 0.2796051758839527,
+    "published_se": 0.032,
+    "computed_se": 0.032053768265643524,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_3",
+    "term": "VA_nonwhite",
+    "published_b": 0.293,
+    "computed_b": 0.2927703891389373,
+    "published_se": 0.033,
+    "computed_se": 0.03279268976128108,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_4",
+    "term": "VA_nonwhite",
+    "published_b": 0.232,
+    "computed_b": 0.23162142682283962,
+    "published_se": 0.041,
+    "computed_se": 0.04057471207292737,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_5",
+    "term": "VA_nonwhite",
+    "published_b": 0.191,
+    "computed_b": 0.1908053142749522,
+    "published_se": 0.04,
+    "computed_se": 0.04016384312509356,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_6",
+    "term": "VA_nonwhite",
+    "published_b": 0.277,
+    "computed_b": 0.2768559721520265,
+    "published_se": 0.04,
+    "computed_se": 0.03965381573742859,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_7",
+    "term": "VA_black96",
+    "published_b": 0.327,
+    "computed_b": 0.327221481985447,
+    "published_se": 0.041,
+    "computed_se": 0.041001100388413446,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_7",
+    "term": "VA_Coloured96",
+    "published_b": 0.204,
+    "computed_b": 0.20368760751974696,
+    "published_se": 0.047,
+    "computed_se": 0.046591565742200206,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  },
+  {
+    "model": "T1_7",
+    "term": "VA_Indian96",
+    "published_b": -0.022,
+    "computed_b": -0.021712264815346747,
+    "published_se": 0.059,
+    "computed_se": 0.05884080735153225,
+    "b_matches_rounding": true,
+    "se_matches_rounding": true
+  }
+]

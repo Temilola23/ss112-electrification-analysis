@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+.DS_Store
+RESEARCH-WAVE-2/Services/stata-original/

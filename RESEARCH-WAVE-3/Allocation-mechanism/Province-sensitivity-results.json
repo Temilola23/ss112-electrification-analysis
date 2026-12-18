@@ -1,0 +1,105 @@
+{
+  "purpose": "Exploratory leave-one-province-out sensitivity; not a causal identification test",
+  "baseline": {
+    "design_full_rank": true,
+    "n": 799,
+    "rank": 52,
+    "contrast": 0.8532348678466589,
+    "q4_cells_eskom_indicator": {
+      "1.0": 170,
+      "0.0": 34
+    }
+  },
+  "omit_province": {
+    "Eastern Cape": {
+      "design_full_rank": true,
+      "n": 623,
+      "rank": 50,
+      "contrast": 0.8180239882584346,
+      "q4_cells_eskom_indicator": {
+        "1.0": 87,
+        "0.0": 22
+      }
+    },
+    "Free State": {
+      "design_full_rank": true,
+      "n": 704,
+      "rank": 50,
+      "contrast": 0.848591885021294,
+      "q4_cells_eskom_indicator": {
+        "1.0": 163,
+        "0.0": 33
+      }
+    },
+    "Gauteng": {
+      "design_full_rank": true,
+      "n": 754,
+      "rank": 50,
+      "contrast": 0.8872573203930538,
+      "q4_cells_eskom_indicator": {
+        "1.0": 167,
+        "0.0": 30
+      }
+    },
+    "KwaZulu-Natal": {
+      "design_full_rank": true,
+      "n": 732,
+      "rank": 50,
+      "contrast": 0.8705666170288707,
+      "q4_cells_eskom_indicator": {
+        "1.0": 169,
+        "0.0": 33
+      }
+    },
+    "Mpumalanga": {
+      "design_full_rank": true,
+      "n": 722,
+      "rank": 50,
+      "contrast": 0.9094678713232456,
+      "q4_cells_eskom_indicator": {
+        "1.0": 155,
+        "0.0": 24
+      }
+    },
+    "North West": {
+      "design_full_rank": true,
+      "n": 746,
+      "rank": 50,
+      "contrast": 0.8605590314076839,
+      "q4_cells_eskom_indicator": {
+        "1.0": 157,
+        "0.0": 33
+      }
+    },
+    "Northern Cape": {
+      "design_full_rank": true,
+      "n": 693,
+      "rank": 50,
+      "contrast": 0.8165314165506901,
+      "q4_cells_eskom_indicator": {
+        "1.0": 159,
+        "0.0": 33
+      }
+    },
+    "Northern Province/ LIM": {
+      "design_full_rank": true,
+      "n": 747,
+      "rank": 50,
+      "contrast": 0.764063738946817,
+      "q4_cells_eskom_indicator": {
+        "1.0": 135,
+        "0.0": 30
+      }
+    },
+    "Western Cape": {
+      "design_full_rank": true,
+      "n": 671,
+      "rank": 50,
+      "contrast": 0.8856291347679409,
+      "q4_cells_eskom_indicator": {
+        "1.0": 168,
+        "0.0": 34
+      }
+    }
+  }
+}
