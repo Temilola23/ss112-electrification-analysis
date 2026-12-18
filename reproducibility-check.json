@@ -3,5 +3,13 @@
   "source_data": "Preserved original Kroth et al. Dataverse observations",
   "archive_sha256": "2d101f42f7e9705d308b00f21ef2f92e26eddad20ca0ab03c11e4de489dc0dd9",
   "all_reported_headline_checks_passed": true,
-  "automatic_download_last_check": "HTTP 403; browser archive import supported and tested"
+  "automatic_download_last_check": "HTTP 403; browser archive import supported and tested",
+  "cleaned_code_full_rerun": true,
+  "file_level_docstrings": 0,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1"
+  }
 }

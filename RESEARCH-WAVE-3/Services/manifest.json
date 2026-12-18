@@ -5,11 +5,11 @@
   "scipy": "1.18.1",
   "data_files": [
     {
-      "file": "[local-workspace]/PUBLIC-ANALYSIS/RESEARCH-WAVE-2/Services/stata-original/dataverse_dataset_PN_2015-12-12.dta",
+      "file": "RESEARCH-WAVE-2/Services/stata-original/dataverse_dataset_PN_2015-12-12.dta",
       "sha256": "cd3bb3efe25dc067e23855667d31adf762d45c9d0bf68166b0abf969359034ec"
     },
     {
-      "file": "[local-workspace]/PUBLIC-ANALYSIS/RESEARCH-WAVE-2/Services/stata-original/dataverse_dataset_MN_2015-12-10.dta",
+      "file": "RESEARCH-WAVE-2/Services/stata-original/dataverse_dataset_MN_2015-12-10.dta",
       "sha256": "f3d79a19e1b9a0d86067bfa6578f788347db6c217cc635e1c44b3084f1c245d0"
     }
   ],
